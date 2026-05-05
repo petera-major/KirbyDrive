@@ -1,0 +1,19 @@
+[
+  {"time":0.133337,"lane":1,"speed":201.067,"action":"idle","near_miss":false},
+  {"time":0.434723,"lane":1,"speed":203.478,"action":"idle","near_miss":false},
+  {"time":0.737472,"lane":1,"speed":205.9,"action":"idle","near_miss":false},
+  {"time":1.03923,"lane":1,"speed":208.314,"action":"idle","near_miss":false},
+  {"time":1.34135,"lane":1,"speed":210.731,"action":"idle","near_miss":false},
+  {"time":1.64417,"lane":1,"speed":213.153,"action":"idle","near_miss":false},
+  {"time":1.94747,"lane":1,"speed":215.58,"action":"idle","near_miss":false},
+  {"time":2.2481,"lane":1,"speed":217.985,"action":"idle","near_miss":false},
+  {"time":2.55016,"lane":1,"speed":220.401,"action":"idle","near_miss":false},
+  {"time":2.85313,"lane":1,"speed":222.825,"action":"idle","near_miss":false},
+  {"time":3.15493,"lane":1,"speed":225.239,"action":"idle","near_miss":false},
+  {"time":3.45608,"lane":1,"speed":227.649,"action":"idle","near_miss":false},
+  {"time":3.75747,"lane":1,"speed":230.06,"action":"idle","near_miss":false},
+  {"time":4.0597,"lane":1,"speed":232.478,"action":"idle","near_miss":false},
+  {"time":4.36178,"lane":2,"speed":234.894,"action":"manual_right","near_miss":false},
+  {"time":4.6649,"lane":2,"speed":237.319,"action":"manual_right","near_miss":false},
+  {"time":4.96629,"lane":2,"speed":239.73,"action":"manual_right","near_miss":false}
+]

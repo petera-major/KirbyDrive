@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/KirbyDrive.dir/src/main.cpp.o -o KirbyDrive  /usr/local/lib/libraylib.dylib

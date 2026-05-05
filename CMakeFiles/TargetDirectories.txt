@@ -1,0 +1,3 @@
+/Users/peteramajor/KirbyDrive/build/CMakeFiles/KirbyDrive.dir
+/Users/peteramajor/KirbyDrive/build/CMakeFiles/edit_cache.dir
+/Users/peteramajor/KirbyDrive/build/CMakeFiles/rebuild_cache.dir
